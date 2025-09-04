@@ -63,3 +63,6 @@ Then open the database, after that we can confirm, if the archive mode is disabl
 
 To enable archive mode,
 
+First we need to down the database
+
+<img width="356" height="105" alt="image" src="https://github.com/user-attachments/assets/95900618-c2c2-4a0f-b301-b48dc2dfcea7" />
