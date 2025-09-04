@@ -105,3 +105,13 @@ First lets determine the location of spfile.
 
 
 Lets down the database and delete the spfile and pfile.
+
+<img width="326" height="125" alt="image" src="https://github.com/user-attachments/assets/dea129e8-ce44-4607-87e5-3b61e2384775" />
+
+
+<img width="598" height="23" alt="image" src="https://github.com/user-attachments/assets/dcf68760-551f-4880-9277-3408d4cc475d" />
+
+
+To verify deleted file,
+
+<img width="745" height="308" alt="image" src="https://github.com/user-attachments/assets/f230999b-76b3-4839-a9a7-39e5375462e2" />
