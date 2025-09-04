@@ -3,6 +3,7 @@ Backup types :
 2. Logical backup
 
 Physical backup (Block by Block) - spfile, control file, datafile, archivelog
+
 Logical backup (SQL statements) - Tablespace, schema, table, full
 
 Physical backup
