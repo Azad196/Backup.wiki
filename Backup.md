@@ -77,4 +77,31 @@ Then open the database, after that we can confirm, if the archive mode is enable
 <img width="732" height="402" alt="image" src="https://github.com/user-attachments/assets/51305c03-b10b-4719-9939-6adef51d41e5" />
 
 
+To check if any backup is available or not.
 
+<img width="1267" height="713" alt="image" src="https://github.com/user-attachments/assets/e4471642-28b0-4f8a-aa2c-09e46fcff7cc" />
+
+<img width="997" height="512" alt="image" src="https://github.com/user-attachments/assets/b7a2bbd0-f995-459b-b33d-80c5ce76b1ff" />
+
+
+To delete already backup files.
+
+<img width="1566" height="731" alt="image" src="https://github.com/user-attachments/assets/d2d6f6a3-5d50-4d8c-aff9-5c18e66dc09f" />
+
+
+To take full backup with archivelog.
+
+<img width="725" height="715" alt="image" src="https://github.com/user-attachments/assets/facb9872-2238-4d6f-8b94-52bfc3cbd009" />
+
+
+
+How to restore spfile.
+
+First lets determine the location of spfile.
+
+<img width="877" height="158" alt="image" src="https://github.com/user-attachments/assets/a4a359e9-1d75-465e-9238-756ae5df7c66" />
+
+<img width="743" height="372" alt="image" src="https://github.com/user-attachments/assets/bfc513e9-3c2a-4919-9e09-f8e26e1cfdf7" />
+
+
+Lets down the database and delete the spfile and pfile.
