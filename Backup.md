@@ -66,3 +66,15 @@ To enable archive mode,
 First we need to down the database
 
 <img width="356" height="105" alt="image" src="https://github.com/user-attachments/assets/95900618-c2c2-4a0f-b301-b48dc2dfcea7" />
+
+
+Then start the database in MOUNT mode.
+
+<img width="982" height="252" alt="image" src="https://github.com/user-attachments/assets/8fe9410c-a4af-4b13-932c-411015e3d4dc" />
+
+Then open the database, after that we can confirm, if the archive mode is enabled or not.
+
+<img width="732" height="402" alt="image" src="https://github.com/user-attachments/assets/51305c03-b10b-4719-9939-6adef51d41e5" />
+
+
+
