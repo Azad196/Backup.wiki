@@ -13,12 +13,19 @@ Physical backup
 It is tool/utility
 
 spfile
+
 controlfile
+
 datafile
+
 archivelog file
+
 full
+
 full plus archivelog
+
 level 0 + tag
+
 level 1 (incremental backup)
 
 
