@@ -145,5 +145,5 @@ level 1 (incremental backup)
 <img width="825" height="271" alt="image" src="https://github.com/user-attachments/assets/3d630153-c251-462e-b52b-9d14bd67e5ff" />
 
 
-# **How to Restore Controlfile.**
+
 
