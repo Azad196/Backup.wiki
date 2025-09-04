@@ -113,3 +113,33 @@ level 1 (incremental backup)
 **To verify deleted file,**
 
 <img width="745" height="308" alt="image" src="https://github.com/user-attachments/assets/f230999b-76b3-4839-a9a7-39e5375462e2" />
+
+
+**If we try to start the database, it won't start.**
+
+<img width="1090" height="93" alt="image" src="https://github.com/user-attachments/assets/51bf2f69-4f71-4d58-8ae0-352e7dcb8883" />
+
+
+## In this case, we need to Restore spfile
+
+**FIrst we need to enter into RMAN**
+
+<img width="851" height="188" alt="image" src="https://github.com/user-attachments/assets/1fa546b0-478f-489e-b495-55b27684805f" />
+
+
+**Then in RMAN, we need to startup database till nomount mode, it will then create temporary instance for recovery, because RMAN is powerful too.**
+
+<img width="1090" height="362" alt="image" src="https://github.com/user-attachments/assets/00902076-cab7-410e-a0d4-4b8a2ea40a2c" />
+
+
+**Now, restore the spfile file from the backup file**
+
+<img width="1620" height="267" alt="image" src="https://github.com/user-attachments/assets/f47c50fc-cc12-496f-8cf1-b04c01125162" />
+
+
+**We can now able to start the database, first lets shutdown from RMAN and then start the database, it will work.**
+
+<img width="308" height="196" alt="image" src="https://github.com/user-attachments/assets/16d072b2-8cce-460c-ab17-aba7db81cbbd" />
+
+
+<img width="825" height="271" alt="image" src="https://github.com/user-attachments/assets/3d630153-c251-462e-b52b-9d14bd67e5ff" />
