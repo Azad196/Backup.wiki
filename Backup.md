@@ -127,7 +127,7 @@ level 1 (incremental backup)
 <img width="851" height="188" alt="image" src="https://github.com/user-attachments/assets/1fa546b0-478f-489e-b495-55b27684805f" />
 
 
-**Then in RMAN, we need to startup database till nomount mode, it will then create temporary instance for recovery, because RMAN is powerful too.**
+**Then in RMAN, we need to startup database till nomount mode, it will then create temporary instance for recovery, because RMAN is powerful tool.**
 
 <img width="1090" height="362" alt="image" src="https://github.com/user-attachments/assets/00902076-cab7-410e-a0d4-4b8a2ea40a2c" />
 
@@ -143,3 +143,7 @@ level 1 (incremental backup)
 
 
 <img width="825" height="271" alt="image" src="https://github.com/user-attachments/assets/3d630153-c251-462e-b52b-9d14bd67e5ff" />
+
+
+# **How to Restore Controlfile.**
+
