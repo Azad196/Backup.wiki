@@ -79,7 +79,12 @@
 
 ## To check if any backup is available or not.
 
+## First way
+
 <img width="1267" height="713" alt="image" src="https://github.com/user-attachments/assets/e4471642-28b0-4f8a-aa2c-09e46fcff7cc" />
+
+
+## Second way
 
 <img width="997" height="512" alt="image" src="https://github.com/user-attachments/assets/b7a2bbd0-f995-459b-b33d-80c5ce76b1ff" />
 
