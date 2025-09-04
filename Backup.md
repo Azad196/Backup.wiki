@@ -1,15 +1,15 @@
-## Backup types :
+## **Backup types :**
 ## 1. Physical backup
 ## 2. Logical backup
 
-## Physical backup (Block by Block) - spfile, control file, datafile, archivelog
+## **Physical backup (Block by Block)** - spfile, control file, datafile, archivelog
 
-## Logical backup (SQL statements) - Tablespace, schema, table, full
+## **Logical backup (SQL statements)** - Tablespace, schema, table, full
 
-## Physical backup
-## 1. OS Level - In this, we are taking backup of each file individually from OS level.
+## **Physical backup**
+## 1. **OS Level** - In this, we are taking backup of each file individually from OS level.
 
-## 2. RMAN - Recovery Manager (hot backup)
+## 2. **RMAN** - Recovery Manager (hot backup)
 ## It is tool/utility
 
 ## spfile
@@ -29,7 +29,7 @@
 ## level 1 (incremental backup)
 
 
-## To check, whether archive mode is enabled or not.
+## **To check, whether archive mode is enabled or not.**
 
 ## 1st way
 
@@ -44,7 +44,7 @@
 
 ## If the database is disabled, we need to enabled, then only the RMAN will work in taking backup.
 
-## To disable archive mode,
+## **To disable archive mode,**
 
 ## First we need to down the database
 
@@ -61,7 +61,7 @@
 <img width="740" height="377" alt="image" src="https://github.com/user-attachments/assets/0b25379b-d6fb-417e-bebe-e738873dc89a" />
 
 
-## To enable archive mode,
+## **To enable archive mode,**
 
 ## First we need to down the database
 
@@ -77,7 +77,7 @@
 <img width="732" height="402" alt="image" src="https://github.com/user-attachments/assets/51305c03-b10b-4719-9939-6adef51d41e5" />
 
 
-## To check if any backup is available or not.
+## **To check if any backup is available or not.**
 
 ## First way
 
@@ -89,18 +89,18 @@
 <img width="997" height="512" alt="image" src="https://github.com/user-attachments/assets/b7a2bbd0-f995-459b-b33d-80c5ce76b1ff" />
 
 
-## To delete already backup files.
+## **To delete already backup files.**
 
 <img width="1566" height="731" alt="image" src="https://github.com/user-attachments/assets/d2d6f6a3-5d50-4d8c-aff9-5c18e66dc09f" />
 
 
-## To take full backup with archivelog.
+## **To take full backup with archivelog.**
 
 <img width="725" height="715" alt="image" src="https://github.com/user-attachments/assets/facb9872-2238-4d6f-8b94-52bfc3cbd009" />
 
 
 
-# How to restore spfile.
+# **How to restore spfile.**
 
 ## First lets determine the location of spfile.
 
