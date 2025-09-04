@@ -32,10 +32,12 @@ level 1 (incremental backup)
 To check, whether archive mode is enabled or not.
 
 1st way
+
 <img width="732" height="177" alt="image" src="https://github.com/user-attachments/assets/af7efaf0-3811-48fd-8787-39048b815a0d" />
 
 
 2nd way
+
 <img width="490" height="133" alt="image" src="https://github.com/user-attachments/assets/69ee5296-fd6b-45c1-8bb4-707cfbf298cd" />
 
 
