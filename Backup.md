@@ -145,11 +145,11 @@ level 1 (incremental backup)
 <img width="825" height="271" alt="image" src="https://github.com/user-attachments/assets/3d630153-c251-462e-b52b-9d14bd67e5ff" />
 
 
-How to Restore Controlfile
+# **How to Restore Controlfile**
 
-First let's remove/delete both the control files.
+**First let's remove/delete both the control files.**
 
-For removing of control01.ctl,
+**For removing of control01.ctl,**
 
 <img width="896" height="525" alt="image" src="https://github.com/user-attachments/assets/ff6c5b6e-ddfe-44b8-b6e0-0a21a3a183b0" />
 
@@ -158,7 +158,7 @@ For removing of control01.ctl,
 <img width="880" height="450" alt="image" src="https://github.com/user-attachments/assets/f1b0970e-9f5a-4f4a-ae33-ee5174cf8ed7" />
 
 
-For removing of control02.ctl
+**For removing of control02.ctl**
 
 <img width="866" height="227" alt="image" src="https://github.com/user-attachments/assets/5be66555-1041-4f51-8eeb-d4cff9870d8f" />
 
@@ -167,29 +167,66 @@ For removing of control02.ctl
 <img width="775" height="151" alt="image" src="https://github.com/user-attachments/assets/52d020b6-1158-4b08-a2a0-a2bba0a0f00b" />
 
 
-Now lets try to start the database without controlfiles, it will give error.
+**Now lets try to start the database without controlfiles, it will give error.**
 
 <img width="990" height="262" alt="image" src="https://github.com/user-attachments/assets/4d9d6a13-9516-43b7-83e5-940bd7b6751b" />
 
-Connect to RMAN for backup of these controlfiles.
+**Connect to RMAN for backup of these controlfiles.**
 
 <img width="997" height="212" alt="image" src="https://github.com/user-attachments/assets/1720e601-268f-4d03-91f8-5423258e1ece" />
 
-First we need to restore controlfiles from autobackup directory.
+**First we need to restore controlfiles from autobackup directory.**
 
 <img width="1665" height="312" alt="image" src="https://github.com/user-attachments/assets/f3da3d0b-8969-42dd-94dd-319d5fc1262b" />
 
-Then alter database to MOUNT mode.
+**Then alter database to MOUNT mode.**
 
 <img width="377" height="116" alt="image" src="https://github.com/user-attachments/assets/2921a514-c456-4d79-a2a3-f3fd56381c23" />
 
-Then restore and recover database.
+**Then restore and recover database.**
 
 <img width="1376" height="751" alt="image" src="https://github.com/user-attachments/assets/55702565-00ff-434f-bc3a-5fdc58ae0a60" />
 
 <img width="1912" height="676" alt="image" src="https://github.com/user-attachments/assets/add4e036-2f9c-4c3b-8841-d2d40869aa5c" />
 
 
-Now alter database to open with resetlogs.
+**Now alter database to OPEN with resetlogs.**
 
 <img width="473" height="97" alt="image" src="https://github.com/user-attachments/assets/ed20e608-8fa9-480a-ac24-b6e51c63590a" />
+
+**We have now successfully restore controlfiles.**
+
+
+# **How to Restore and Recover Datafiles.**
+
+**IF all the files got deleted.**
+
+<img width="885" height="522" alt="image" src="https://github.com/user-attachments/assets/9fdd4d25-ccb9-4f67-8961-c6ed86e45c3a" />
+
+<img width="497" height="22" alt="image" src="https://github.com/user-attachments/assets/2b4a368d-c6b5-4198-8419-efe3f9a751ee" />
+
+<img width="860" height="231" alt="image" src="https://github.com/user-attachments/assets/6bb08778-7e96-43ee-bd4f-2090e0be6ba0" />
+
+
+**To restore.**
+
+**First enter into RMAN tool.**
+
+<img width="998" height="206" alt="image" src="https://github.com/user-attachments/assets/f092af49-37c8-423a-b129-9581a2ca0b8e" />
+
+**Startup to MOUNT mode.**
+
+<img width="610" height="292" alt="image" src="https://github.com/user-attachments/assets/e43cda43-5cd4-4b86-9159-b7dc384be9ac" />
+
+**We can now restore and recover datafiles.**
+
+<img width="1906" height="532" alt="image" src="https://github.com/user-attachments/assets/542942e2-3549-4526-941a-42065f0409d8" />
+
+<img width="1907" height="613" alt="image" src="https://github.com/user-attachments/assets/0d2e06c7-d1f8-4052-bcdc-7884a640a86a" />
+
+
+**At last we can alter database to OPEN.**
+
+<img width="368" height="228" alt="image" src="https://github.com/user-attachments/assets/697f5deb-8ca3-41e9-a11a-081eb9684d19" />
+
+**We have now successfully restore datafiles.**
