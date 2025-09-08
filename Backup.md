@@ -167,5 +167,29 @@ For removing of control02.ctl
 <img width="775" height="151" alt="image" src="https://github.com/user-attachments/assets/52d020b6-1158-4b08-a2a0-a2bba0a0f00b" />
 
 
-Now lets try to start the database without controlfiles
+Now lets try to start the database without controlfiles, it will give error.
 
+<img width="990" height="262" alt="image" src="https://github.com/user-attachments/assets/4d9d6a13-9516-43b7-83e5-940bd7b6751b" />
+
+Connect to RMAN for backup of these controlfiles.
+
+<img width="997" height="212" alt="image" src="https://github.com/user-attachments/assets/1720e601-268f-4d03-91f8-5423258e1ece" />
+
+First we need to restore controlfiles from autobackup directory.
+
+<img width="1665" height="312" alt="image" src="https://github.com/user-attachments/assets/f3da3d0b-8969-42dd-94dd-319d5fc1262b" />
+
+Then alter database to MOUNT mode.
+
+<img width="377" height="116" alt="image" src="https://github.com/user-attachments/assets/2921a514-c456-4d79-a2a3-f3fd56381c23" />
+
+Then restore and recover database.
+
+<img width="1376" height="751" alt="image" src="https://github.com/user-attachments/assets/55702565-00ff-434f-bc3a-5fdc58ae0a60" />
+
+<img width="1912" height="676" alt="image" src="https://github.com/user-attachments/assets/add4e036-2f9c-4c3b-8841-d2d40869aa5c" />
+
+
+Now alter database to open with resetlogs.
+
+<img width="473" height="97" alt="image" src="https://github.com/user-attachments/assets/ed20e608-8fa9-480a-ac24-b6e51c63590a" />
