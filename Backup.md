@@ -153,7 +153,7 @@ For removing of control01.ctl,
 
 <img width="896" height="525" alt="image" src="https://github.com/user-attachments/assets/ff6c5b6e-ddfe-44b8-b6e0-0a21a3a183b0" />
 
-<img width="577" height="26" alt="image" src="https://github.com/user-attachments/assets/b2643c2f-f905-4cc4-a905-9156b97bd116" />
+<img width="538" height="28" alt="image" src="https://github.com/user-attachments/assets/6f3ef177-a9de-4d39-8424-153dc6475cd5" />
 
 <img width="880" height="450" alt="image" src="https://github.com/user-attachments/assets/f1b0970e-9f5a-4f4a-ae33-ee5174cf8ed7" />
 
@@ -162,7 +162,7 @@ For removing of control02.ctl
 
 <img width="866" height="227" alt="image" src="https://github.com/user-attachments/assets/5be66555-1041-4f51-8eeb-d4cff9870d8f" />
 
-<img width="573" height="28" alt="image" src="https://github.com/user-attachments/assets/4c2b6d4a-a21d-46ec-9d19-3e9f2ac17604" />
+<img width="541" height="23" alt="image" src="https://github.com/user-attachments/assets/5701bd93-1e7a-4e81-91f1-b65e70c4878e" />
 
 <img width="775" height="151" alt="image" src="https://github.com/user-attachments/assets/52d020b6-1158-4b08-a2a0-a2bba0a0f00b" />
 
